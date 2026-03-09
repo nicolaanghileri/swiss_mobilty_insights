@@ -1,0 +1,2124 @@
+gemeinde_id,kanton_id,gemeinde_name
+1,1,Aeugst am Albis
+2,1,Affoltern am Albis
+3,1,Bonstetten
+4,1,Hausen am Albis
+5,1,Hedingen
+6,1,Kappel am Albis
+7,1,Knonau
+8,1,Maschwanden
+9,1,Mettmenstetten
+10,1,Obfelden
+11,1,Ottenbach
+12,1,Rifferswil
+13,1,Stallikon
+14,1,Wettswil am Albis
+22,1,Benken (ZH)
+23,1,Berg am Irchel
+24,1,Buch am Irchel
+25,1,Dachsen
+26,1,Dorf
+27,1,Feuerthalen
+28,1,Flaach
+29,1,Flurlingen
+31,1,Henggart
+33,1,Kleinandelfingen
+34,1,Laufen-Uhwiesen
+35,1,Marthalen
+37,1,Ossingen
+38,1,Rheinau
+39,1,Thalheim an der Thur
+40,1,Trüllikon
+41,1,Truttikon
+43,1,Volken
+51,1,Bachenbülach
+52,1,Bassersdorf
+53,1,Bülach
+54,1,Dietlikon
+55,1,Eglisau
+56,1,Embrach
+57,1,Freienstein-Teufen
+58,1,Glattfelden
+59,1,Hochfelden
+60,1,Höri
+61,1,Hüntwangen
+62,1,Kloten
+63,1,Lufingen
+64,1,Nürensdorf
+65,1,Oberembrach
+66,1,Opfikon
+67,1,Rafz
+68,1,Rorbas
+69,1,Wallisellen
+70,1,Wasterkingen
+71,1,Wil (ZH)
+72,1,Winkel
+81,1,Bachs
+82,1,Boppelsen
+83,1,Buchs (ZH)
+84,1,Dällikon
+85,1,Dänikon
+86,1,Dielsdorf
+87,1,Hüttikon
+88,1,Neerach
+89,1,Niederglatt
+90,1,Niederhasli
+91,1,Niederweningen
+92,1,Oberglatt
+93,1,Oberweningen
+94,1,Otelfingen
+95,1,Regensberg
+96,1,Regensdorf
+97,1,Rümlang
+98,1,Schleinikon
+99,1,Schöfflisdorf
+100,1,Stadel
+101,1,Steinmaur
+102,1,Weiach
+111,1,Bäretswil
+112,1,Bubikon
+113,1,Dürnten
+114,1,Fischenthal
+115,1,Gossau (ZH)
+116,1,Grüningen
+117,1,Hinwil
+118,1,Rüti (ZH)
+119,1,Seegräben
+120,1,Wald (ZH)
+121,1,Wetzikon (ZH)
+131,1,Adliswil
+135,1,Kilchberg (ZH)
+136,1,Langnau am Albis
+137,1,Oberrieden
+138,1,Richterswil
+139,1,Rüschlikon
+141,1,Thalwil
+151,1,Erlenbach (ZH)
+152,1,Herrliberg
+153,1,Hombrechtikon
+154,1,Küsnacht (ZH)
+155,1,Männedorf
+156,1,Meilen
+157,1,Oetwil am See
+158,1,Stäfa
+159,1,Uetikon am See
+160,1,Zumikon
+161,1,Zollikon
+172,1,Fehraltorf
+173,1,Hittnau
+176,1,Lindau
+177,1,Pfäffikon
+178,1,Russikon
+180,1,Weisslingen
+181,1,Wila
+182,1,Wildberg
+191,1,Dübendorf
+192,1,Egg
+193,1,Fällanden
+194,1,Greifensee
+195,1,Maur
+196,1,Mönchaltorf
+197,1,Schwerzenbach
+198,1,Uster
+199,1,Volketswil
+200,1,Wangen-Brüttisellen
+211,1,Altikon
+213,1,Brütten
+214,1,Dägerlen
+215,1,Dättlikon
+216,1,Dinhard
+218,1,Ellikon an der Thur
+219,1,Elsau
+220,1,Hagenbuch
+221,1,Hettlingen
+223,1,Neftenbach
+224,1,Pfungen
+225,1,Rickenbach (ZH)
+226,1,Schlatt (ZH)
+227,1,Seuzach
+228,1,Turbenthal
+230,1,Winterthur
+231,1,Zell (ZH)
+241,1,Aesch (ZH)
+242,1,Birmensdorf (ZH)
+243,1,Dietikon
+244,1,Geroldswil
+245,1,Oberengstringen
+246,1,Oetwil an der Limmat
+247,1,Schlieren
+248,1,Uitikon
+249,1,Unterengstringen
+250,1,Urdorf
+251,1,Weiningen (ZH)
+261,1,Zürich
+291,1,Andelfingen
+292,1,Stammheim
+293,1,Wädenswil
+294,1,Elgg
+295,1,Horgen
+296,1,Illnau-Effretikon
+297,1,Bauma
+298,1,Wiesendangen
+301,2,Aarberg
+302,2,Bargen (BE)
+303,2,Grossaffoltern
+304,2,Kallnach
+305,2,Kappelen
+306,2,Lyss
+307,2,Meikirch
+309,2,Radelfingen
+310,2,Rapperswil (BE)
+311,2,Schüpfen
+312,2,Seedorf (BE)
+321,2,Aarwangen
+322,2,Auswil
+323,2,Bannwil
+324,2,Bleienbach
+325,2,Busswil bei Melchnau
+326,2,Gondiswil
+329,2,Langenthal
+331,2,Lotzwil
+332,2,Madiswil
+333,2,Melchnau
+335,2,Oeschenbach
+336,2,Reisiswil
+337,2,Roggwil (BE)
+338,2,Rohrbach
+339,2,Rohrbachgraben
+340,2,Rütschelen
+341,2,Schwarzhäusern
+342,2,Thunstetten
+344,2,Ursenbach
+345,2,Wynau
+351,2,Bern
+352,2,Bolligen
+353,2,Bremgarten bei Bern
+354,2,Kirchlindach
+355,2,Köniz
+356,2,Muri bei Bern
+357,2,Oberbalm
+358,2,Stettlen
+359,2,Vechigen
+360,2,Wohlen bei Bern
+361,2,Zollikofen
+362,2,Ittigen
+363,2,Ostermundigen
+371,2,Biel/Bienne
+372,2,Evilard
+381,2,Arch
+382,2,Büetigen
+383,2,Büren an der Aare
+385,2,Diessbach bei Büren
+386,2,Dotzigen
+387,2,Lengnau (BE)
+388,2,Leuzigen
+389,2,Meienried
+390,2,Meinisberg
+391,2,Oberwil bei Büren
+392,2,Pieterlen
+393,2,Rüti bei Büren
+394,2,Wengi
+401,2,Aefligen
+402,2,Alchenstorf
+403,2,Bäriswil
+404,2,Burgdorf
+405,2,Ersigen
+406,2,Hasle bei Burgdorf
+407,2,Heimiswil
+408,2,Hellsau
+409,2,Hindelbank
+410,2,Höchstetten
+411,2,Kernenried
+412,2,Kirchberg (BE)
+413,2,Koppigen
+414,2,Krauchthal
+415,2,Lyssach
+418,2,Oberburg
+420,2,Rüdtligen-Alchenflüh
+421,2,Rumendingen
+422,2,Rüti bei Lyssach
+423,2,Willadingen
+424,2,Wynigen
+431,2,Corgémont
+432,2,Cormoret
+433,2,Cortébert
+434,2,Courtelary
+435,2,La Ferrière
+437,2,Mont-Tramelan
+438,2,Orvin
+441,2,Renan (BE)
+442,2,Romont (BE)
+443,2,Saint-Imier
+444,2,Sonceboz-Sombeval
+445,2,Sonvilier
+446,2,Tramelan
+448,2,Villeret
+449,2,Sauge
+450,2,Péry-La Heutte
+491,2,Brüttelen
+492,2,Erlach
+493,2,Finsterhennen
+494,2,Gals
+495,2,Gampelen
+496,2,Ins
+497,2,Lüscherz
+498,2,Müntschemier
+499,2,Siselen
+500,2,Treiten
+501,2,Tschugg
+502,2,Vinelz
+533,2,Bätterkinden
+535,2,Deisswil bei Münchenbuchsee
+538,2,Fraubrunnen
+540,2,Jegenstorf
+541,2,Iffwil
+543,2,Mattstetten
+544,2,Moosseedorf
+546,2,Münchenbuchsee
+551,2,Urtenen-Schönbühl
+552,2,Utzenstorf
+553,2,Wiggiswil
+554,2,Wiler bei Utzenstorf
+556,2,Zielebach
+557,2,Zuzwil (BE)
+561,2,Adelboden
+562,2,Aeschi bei Spiez
+563,2,Frutigen
+564,2,Kandergrund
+565,2,Kandersteg
+566,2,Krattigen
+567,2,Reichenbach im Kandertal
+571,2,Beatenberg
+572,2,Bönigen
+573,2,Brienz (BE)
+574,2,Brienzwiler
+575,2,Därligen
+576,2,Grindelwald
+577,2,Gsteigwiler
+578,2,Gündlischwand
+579,2,Habkern
+580,2,Hofstetten bei Brienz
+581,2,Interlaken
+582,2,Iseltwald
+584,2,Lauterbrunnen
+585,2,Leissigen
+586,2,Lütschental
+587,2,Matten bei Interlaken
+588,2,Niederried bei Interlaken
+589,2,Oberried am Brienzersee
+590,2,Ringgenberg (BE)
+591,2,Saxeten
+592,2,Schwanden bei Brienz
+593,2,Unterseen
+594,2,Wilderswil
+602,2,Arni (BE)
+603,2,Biglen
+605,2,Bowil
+606,2,Brenzikofen
+607,2,Freimettigen
+608,2,Grosshöchstetten
+609,2,Häutligen
+610,2,Herbligen
+611,2,Kiesen
+612,2,Konolfingen
+613,2,Landiswil
+614,2,Linden
+615,2,Mirchel
+616,2,Münsingen
+617,2,Niederhünigen
+619,2,Oberdiessbach
+620,2,Oberthal
+622,2,Oppligen
+623,2,Rubigen
+626,2,Walkringen
+627,2,Worb
+628,2,Zäziwil
+629,2,Oberhünigen
+630,2,Allmendingen
+632,2,Wichtrach
+662,2,Ferenbalm
+663,2,Frauenkappelen
+665,2,Gurbrü
+666,2,Kriechenwil
+667,2,Laupen
+668,2,Mühleberg
+669,2,Münchenwiler
+670,2,Neuenegg
+671,2,Wileroltigen
+681,2,Belprahon
+683,2,Champoz
+687,2,Corcelles (BE)
+690,2,Court
+691,2,Crémines
+692,2,Eschert
+694,2,Grandval
+696,2,Loveresse
+701,2,Perrefitte
+703,2,Reconvilier
+704,2,Roches (BE)
+706,2,Saicourt
+707,2,Saules (BE)
+708,2,Schelten
+709,2,Seehof
+711,2,Sorvilier
+713,2,Tavannes
+715,2,Rebévelier
+716,2,Petit-Val
+717,2,Valbirse
+723,2,La Neuveville
+724,2,Nods
+726,2,Plateau de Diesse
+731,2,Aegerten
+732,2,Bellmund
+733,2,Brügg
+734,2,Bühl
+735,2,Epsach
+736,2,Hagneck
+737,2,Hermrigen
+738,2,Jens
+739,2,Ipsach
+740,2,Ligerz
+741,2,Merzligen
+742,2,Mörigen
+743,2,Nidau
+744,2,Orpund
+745,2,Port
+746,2,Safnern
+747,2,Scheuren
+748,2,Schwadernau
+749,2,Studen (BE)
+750,2,Sutz-Lattrigen
+751,2,Täuffelen
+754,2,Walperswil
+755,2,Worben
+756,2,Twann-Tüscherz
+761,2,Därstetten
+762,2,Diemtigen
+763,2,Erlenbach im Simmental
+766,2,Oberwil im Simmental
+767,2,Reutigen
+768,2,Spiez
+769,2,Wimmis
+770,2,Stocken-Höfen
+782,2,Guttannen
+783,2,Hasliberg
+784,2,Innertkirchen
+785,2,Meiringen
+786,2,Schattenhalb
+791,2,Boltigen
+792,2,Lenk
+793,2,St. Stephan
+794,2,Zweisimmen
+841,2,Gsteig
+842,2,Lauenen
+843,2,Saanen
+852,2,Guggisberg
+853,2,Rüschegg
+855,2,Schwarzenburg
+861,2,Belp
+863,2,Burgistein
+866,2,Gerzensee
+867,2,Gurzelen
+868,2,Jaberg
+869,2,Kaufdorf
+870,2,Kehrsatz
+872,2,Kirchdorf (BE)
+877,2,Niedermuhlern
+879,2,Riggisberg
+880,2,Rüeggisberg
+883,2,Seftigen
+884,2,Toffen
+885,2,Uttigen
+886,2,Wattenwil
+888,2,Wald (BE)
+889,2,Thurnen
+901,2,Eggiwil
+902,2,Langnau im Emmental
+903,2,Lauperswil
+904,2,Röthenbach im Emmental
+905,2,Rüderswil
+906,2,Schangnau
+907,2,Signau
+908,2,Trub
+909,2,Trubschachen
+921,2,Amsoldingen
+922,2,Blumenstein
+923,2,Buchholterberg
+924,2,Eriz
+925,2,Fahrni
+927,2,Heiligenschwendi
+928,2,Heimberg
+929,2,Hilterfingen
+931,2,Homberg
+932,2,Horrenbach-Buchen
+934,2,Oberhofen am Thunersee
+935,2,Oberlangenegg
+936,2,Pohlern
+938,2,Sigriswil
+939,2,Steffisburg
+940,2,Teuffenthal (BE)
+941,2,Thierachern
+942,2,Thun
+943,2,Uebeschi
+944,2,Uetendorf
+945,2,Unterlangenegg
+946,2,Wachseldorn
+948,2,Forst-Längenbühl
+951,2,Affoltern im Emmental
+952,2,Dürrenroth
+953,2,Eriswil
+954,2,Huttwil
+955,2,Lützelflüh
+956,2,Rüegsau
+957,2,Sumiswald
+958,2,Trachselwald
+959,2,Walterswil (BE)
+960,2,Wyssachen
+971,2,Attiswil
+972,2,Berken
+973,2,Bettenhausen
+975,2,Farnern
+976,2,Graben
+977,2,Heimenhausen
+979,2,Herzogenbuchsee
+980,2,Inkwil
+981,2,Niederbipp
+982,2,Niederönz
+983,2,Oberbipp
+985,2,Ochlenberg
+987,2,Rumisberg
+988,2,Seeberg
+989,2,Thörigen
+990,2,Walliswil bei Niederbipp
+991,2,Walliswil bei Wangen
+992,2,Wangen an der Aare
+995,2,Wiedlisbach
+1001,3,Doppleschwand
+1002,3,Entlebuch
+1004,3,Flühli
+1005,3,Hasle (LU)
+1007,3,Romoos
+1008,3,Schüpfheim
+1009,3,Werthenstein
+1010,3,Escholzmatt-Marbach
+1021,3,Aesch (LU)
+1023,3,Ballwil
+1024,3,Emmen
+1025,3,Ermensee
+1026,3,Eschenbach (LU)
+1030,3,Hitzkirch
+1031,3,Hochdorf
+1032,3,Hohenrain
+1033,3,Inwil
+1037,3,Rain
+1039,3,Römerswil
+1040,3,Rothenburg
+1041,3,Schongau
+1051,3,Adligenswil
+1052,3,Buchrain
+1053,3,Dierikon
+1054,3,Ebikon
+1055,3,Gisikon
+1056,3,Greppen
+1058,3,Horw
+1059,3,Kriens
+1061,3,Luzern
+1062,3,Malters
+1063,3,Meggen
+1064,3,Meierskappel
+1065,3,Root
+1066,3,Schwarzenberg
+1067,3,Udligenswil
+1068,3,Vitznau
+1069,3,Weggis
+1081,3,Beromünster
+1082,3,Büron
+1083,3,Buttisholz
+1084,3,Eich
+1085,3,Geuensee
+1086,3,Grosswangen
+1088,3,Hildisrieden
+1089,3,Knutwil
+1091,3,Mauensee
+1093,3,Neuenkirch
+1094,3,Nottwil
+1095,3,Oberkirch
+1097,3,Rickenbach (LU)
+1098,3,Ruswil
+1099,3,Schenkon
+1100,3,Schlierbach
+1102,3,Sempach
+1103,3,Sursee
+1104,3,Triengen
+1107,3,Wolhusen
+1121,3,Alberswil
+1122,3,Altbüron
+1123,3,Altishofen
+1125,3,Dagmersellen
+1127,3,Egolzwil
+1128,3,Ettiswil
+1129,3,Fischbach
+1131,3,Grossdietwil
+1132,3,Hergiswil bei Willisau
+1135,3,Luthern
+1136,3,Menznau
+1137,3,Nebikon
+1139,3,Pfaffnau
+1140,3,Reiden
+1142,3,Roggliswil
+1143,3,Schötz
+1145,3,Ufhusen
+1146,3,Wauwil
+1147,3,Wikon
+1150,3,Zell (LU)
+1151,3,Willisau
+1201,4,Altdorf (UR)
+1202,4,Andermatt
+1203,4,Attinghausen
+1205,4,Bürglen (UR)
+1206,4,Erstfeld
+1207,4,Flüelen
+1208,4,Göschenen
+1209,4,Gurtnellen
+1210,4,Hospental
+1211,4,Isenthal
+1212,4,Realp
+1213,4,Schattdorf
+1214,4,Seedorf (UR)
+1215,4,Seelisberg
+1216,4,Silenen
+1217,4,Sisikon
+1218,4,Spiringen
+1219,4,Unterschächen
+1220,4,Wassen
+1301,5,Einsiedeln
+1311,5,Gersau
+1321,5,Feusisberg
+1322,5,Freienbach
+1323,5,Wollerau
+1331,5,Küssnacht (SZ)
+1341,5,Altendorf
+1342,5,Galgenen
+1343,5,Innerthal
+1344,5,Lachen
+1345,5,Reichenburg
+1346,5,Schübelbach
+1347,5,Tuggen
+1348,5,Vorderthal
+1349,5,Wangen (SZ)
+1361,5,Alpthal
+1362,5,Arth
+1363,5,Illgau
+1364,5,Ingenbohl
+1365,5,Lauerz
+1366,5,Morschach
+1367,5,Muotathal
+1368,5,Oberiberg
+1369,5,Riemenstalden
+1370,5,Rothenthurm
+1371,5,Sattel
+1372,5,Schwyz
+1373,5,Steinen
+1374,5,Steinerberg
+1375,5,Unteriberg
+1401,6,Alpnach
+1402,6,Engelberg
+1403,6,Giswil
+1404,6,Kerns
+1405,6,Lungern
+1406,6,Sachseln
+1407,6,Sarnen
+1501,7,Beckenried
+1502,7,Buochs
+1503,7,Dallenwil
+1504,7,Emmetten
+1505,7,Ennetbürgen
+1506,7,Ennetmoos
+1507,7,Hergiswil (NW)
+1508,7,Oberdorf (NW)
+1509,7,Stans
+1510,7,Stansstad
+1511,7,Wolfenschiessen
+1630,8,Glarus Nord
+1631,8,Glarus Süd
+1632,8,Glarus
+1701,9,Baar
+1702,9,Cham
+1703,9,Hünenberg
+1704,9,Menzingen
+1705,9,Neuheim
+1706,9,Oberägeri
+1707,9,Risch
+1708,9,Steinhausen
+1709,9,Unterägeri
+1710,9,Walchwil
+1711,9,Zug
+2008,10,Châtillon (FR)
+2011,10,Cugy (FR)
+2022,10,Gletterens
+2025,10,Lully (FR)
+2029,10,Montagny (FR)
+2035,10,Nuvilly
+2038,10,Prévondavaux
+2041,10,Saint-Aubin (FR)
+2043,10,Sévaz
+2044,10,Surpierre
+2045,10,Vallon
+2050,10,Les Montets
+2051,10,Delley-Portalban
+2053,10,Belmont-Broye
+2054,10,Estavayer
+2055,10,Cheyres-Châbles
+2056,10,Fétigny-Ménières
+2063,10,Billens-Hennens
+2067,10,Le Châtelard
+2068,10,Châtonnaye
+2079,10,Grangettes
+2086,10,Massonnens
+2087,10,Mézières (FR)
+2096,10,Romont (FR)
+2097,10,Rue
+2099,10,Siviriez
+2102,10,Ursy
+2113,10,Vuisternens-devant-Romont
+2114,10,Villorsonnens
+2115,10,Torny
+2117,10,Villaz
+2121,10,Haut-Intyamon
+2122,10,Pont-en-Ogoz
+2123,10,Botterens
+2124,10,Broc
+2125,10,Bulle
+2128,10,Châtel-sur-Montsalvens
+2129,10,Corbières
+2130,10,Crésuz
+2131,10,Echarlens
+2134,10,Grandvillard
+2135,10,Gruyères
+2137,10,Hauteville
+2138,10,Jaun
+2140,10,Marsens
+2143,10,Morlon
+2145,10,Le Pâquier (FR)
+2147,10,Pont-la-Ville
+2148,10,Riaz
+2149,10,La Roche
+2152,10,Sâles
+2153,10,Sorens
+2155,10,Vaulruz
+2160,10,Vuadens
+2162,10,Bas-Intyamon
+2163,10,Val-de-Charmey
+2173,10,Autigny
+2174,10,Avry
+2175,10,Belfaux
+2177,10,Chénens
+2183,10,Corminboeuf
+2186,10,Cottens (FR)
+2194,10,Ferpicloz
+2196,10,Fribourg
+2197,10,Givisiez
+2198,10,Granges-Paccot
+2206,10,Marly
+2208,10,Matran
+2211,10,Neyruz (FR)
+2216,10,Pierrafortscha
+2220,10,Le Mouret
+2226,10,Treyvaux
+2228,10,Villars-sur-Glâne
+2230,10,Villarsel-sur-Marly
+2233,10,Hauterive (FR)
+2234,10,La Brillaz
+2235,10,La Sonnaz
+2236,10,Gibloux
+2237,10,Prez
+2238,10,Bois-d'Amont
+2239,10,Grolley-Ponthaux
+2250,10,Courgevaux
+2254,10,Courtepin
+2257,10,Cressier (FR)
+2258,10,Fräschels
+2261,10,Greng
+2262,10,Gurmels
+2265,10,Kerzers
+2266,10,Kleinbösingen
+2271,10,Meyriez
+2272,10,Misery-Courtion
+2274,10,Muntelier
+2275,10,Murten
+2276,10,Ried bei Kerzers
+2284,10,Mont-Vully
+2292,10,Brünisried
+2293,10,Düdingen
+2294,10,Giffers
+2295,10,Bösingen
+2296,10,Heitenried
+2299,10,Plaffeien
+2300,10,Plasselb
+2301,10,Rechthalten
+2303,10,St. Silvester
+2304,10,St. Ursen
+2305,10,Schmitten (FR)
+2306,10,Tafers
+2307,10,Tentlingen
+2308,10,Ueberstorf
+2309,10,Wünnewil-Flamatt
+2321,10,Attalens
+2323,10,Bossonnens
+2325,10,Châtel-Saint-Denis
+2328,10,Granges (Veveyse)
+2333,10,Remaufens
+2335,10,Saint-Martin (FR)
+2336,10,Semsales
+2337,10,Le Flon
+2338,10,La Verrerie
+2391,10,Staatswald Galm
+2401,11,Egerkingen
+2402,11,Härkingen
+2403,11,Kestenholz
+2404,11,Neuendorf
+2405,11,Niederbuchsiten
+2406,11,Oberbuchsiten
+2407,11,Oensingen
+2408,11,Wolfwil
+2421,11,Aedermannsdorf
+2422,11,Balsthal
+2424,11,Herbetswil
+2425,11,Holderbank (SO)
+2426,11,Laupersdorf
+2427,11,Matzendorf
+2428,11,Mümliswil-Ramiswil
+2430,11,Welschenrohr-Gänsbrunnen
+2445,11,Biezwil
+2455,11,Lüterkofen-Ichertswil
+2457,11,Messen
+2461,11,Schnottwil
+2463,11,Unterramsern
+2464,11,Lüsslingen-Nennigkofen
+2465,11,Buchegg
+2471,11,Bättwil
+2472,11,Büren (SO)
+2473,11,Dornach
+2474,11,Gempen
+2475,11,Hochwald
+2476,11,Hofstetten-Flüh
+2477,11,Metzerlen-Mariastein
+2478,11,Nuglar-St. Pantaleon
+2479,11,Rodersdorf
+2480,11,Seewen
+2481,11,Witterswil
+2491,11,Hauenstein-Ifenthal
+2492,11,Kienberg
+2493,11,Lostorf
+2495,11,Niedergösgen
+2497,11,Obergösgen
+2499,11,Stüsslingen
+2500,11,Trimbach
+2501,11,Winznau
+2502,11,Wisen (SO)
+2503,11,Erlinsbach (SO)
+2511,11,Aeschi (SO)
+2513,11,Biberist
+2514,11,Bolken
+2516,11,Deitingen
+2517,11,Derendingen
+2518,11,Etziken
+2519,11,Gerlafingen
+2523,11,Horriwil
+2524,11,Hüniken
+2525,11,Kriegstetten
+2526,11,Lohn-Ammannsegg
+2527,11,Luterbach
+2528,11,Obergerlafingen
+2530,11,Recherswil
+2532,11,Subingen
+2534,11,Zuchwil
+2535,11,Drei Höfe
+2541,11,Balm bei Günsberg
+2542,11,Bellach
+2543,11,Bettlach
+2544,11,Feldbrunnen-St. Niklaus
+2545,11,Flumenthal
+2546,11,Grenchen
+2547,11,Günsberg
+2548,11,Hubersdorf
+2549,11,Kammersrohr
+2550,11,Langendorf
+2551,11,Lommiswil
+2553,11,Oberdorf (SO)
+2554,11,Riedholz
+2555,11,Rüttenen
+2556,11,Selzach
+2571,11,Boningen
+2572,11,Däniken
+2573,11,Dulliken
+2574,11,Eppenberg-Wöschnau
+2575,11,Fulenbach
+2576,11,Gretzenbach
+2578,11,Gunzgen
+2579,11,Hägendorf
+2580,11,Kappel (SO)
+2581,11,Olten
+2582,11,Rickenbach (SO)
+2583,11,Schönenwerd
+2584,11,Starrkirch-Wil
+2585,11,Walterswil (SO)
+2586,11,Wangen bei Olten
+2601,11,Solothurn
+2611,11,Bärschwil
+2612,11,Beinwil (SO)
+2613,11,Breitenbach
+2614,11,Büsserach
+2615,11,Erschwil
+2616,11,Fehren
+2617,11,Grindel
+2618,11,Himmelried
+2619,11,Kleinlützel
+2620,11,Meltingen
+2621,11,Nunningen
+2622,11,Zullwil
+2701,12,Basel
+2702,12,Bettingen
+2703,12,Riehen
+2761,13,Aesch (BL)
+2762,13,Allschwil
+2763,13,Arlesheim
+2764,13,Biel-Benken
+2765,13,Binningen
+2766,13,Birsfelden
+2767,13,Bottmingen
+2768,13,Ettingen
+2769,13,Münchenstein
+2770,13,Muttenz
+2771,13,Oberwil (BL)
+2772,13,Pfeffingen
+2773,13,Reinach (BL)
+2774,13,Schönenbuch
+2775,13,Therwil
+2781,13,Blauen
+2782,13,Brislach
+2783,13,Burg im Leimental
+2784,13,Dittingen
+2785,13,Duggingen
+2786,13,Grellingen
+2787,13,Laufen
+2788,13,Liesberg
+2789,13,Nenzlingen
+2790,13,Roggenburg
+2791,13,Röschenz
+2792,13,Wahlen
+2793,13,Zwingen
+2821,13,Arisdorf
+2822,13,Augst
+2823,13,Bubendorf
+2824,13,Frenkendorf
+2825,13,Füllinsdorf
+2826,13,Giebenach
+2827,13,Hersberg
+2828,13,Lausen
+2829,13,Liestal
+2830,13,Lupsingen
+2831,13,Pratteln
+2832,13,Ramlinsburg
+2833,13,Seltisberg
+2834,13,Ziefen
+2841,13,Anwil
+2842,13,Böckten
+2843,13,Buckten
+2844,13,Buus
+2845,13,Diepflingen
+2846,13,Gelterkinden
+2847,13,Häfelfingen
+2848,13,Hemmiken
+2849,13,Itingen
+2850,13,Känerkinden
+2851,13,Kilchberg (BL)
+2852,13,Läufelfingen
+2853,13,Maisprach
+2854,13,Nusshof
+2855,13,Oltingen
+2856,13,Ormalingen
+2857,13,Rickenbach (BL)
+2858,13,Rothenfluh
+2859,13,Rümlingen
+2860,13,Rünenberg
+2861,13,Sissach
+2862,13,Tecknau
+2863,13,Tenniken
+2864,13,Thürnen
+2865,13,Wenslingen
+2866,13,Wintersingen
+2867,13,Wittinsburg
+2868,13,Zeglingen
+2869,13,Zunzgen
+2881,13,Arboldswil
+2882,13,Bennwil
+2883,13,Bretzwil
+2884,13,Diegten
+2885,13,Eptingen
+2886,13,Hölstein
+2887,13,Lampenberg
+2888,13,Langenbruck
+2889,13,Lauwil
+2890,13,Liedertswil
+2891,13,Niederdorf
+2892,13,Oberdorf (BL)
+2893,13,Reigoldswil
+2894,13,Titterten
+2895,13,Waldenburg
+2901,14,Gächlingen
+2903,14,Löhningen
+2904,14,Neunkirch
+2914,14,Büttenhardt
+2915,14,Dörflingen
+2917,14,Lohn (SH)
+2919,14,Stetten (SH)
+2920,14,Thayngen
+2931,14,Bargen (SH)
+2932,14,Beringen
+2933,14,Buchberg
+2936,14,Merishausen
+2937,14,Neuhausen am Rheinfall
+2938,14,Rüdlingen
+2939,14,Schaffhausen
+2951,14,Beggingen
+2952,14,Schleitheim
+2953,14,Siblingen
+2961,14,Buch (SH)
+2962,14,Hemishofen
+2963,14,Ramsen
+2964,14,Stein am Rhein
+2971,14,Hallau
+2972,14,Oberhallau
+2973,14,Trasadingen
+2974,14,Wilchingen
+3001,15,Herisau
+3002,15,Hundwil
+3003,15,Schönengrund
+3004,15,Schwellbrunn
+3005,15,Stein (AR)
+3006,15,Urnäsch
+3007,15,Waldstatt
+3021,15,Bühler
+3022,15,Gais
+3023,15,Speicher
+3024,15,Teufen (AR)
+3025,15,Trogen
+3031,15,Grub (AR)
+3032,15,Heiden
+3033,15,Lutzenberg
+3034,15,Rehetobel
+3035,15,Reute (AR)
+3036,15,Wald (AR)
+3037,15,Walzenhausen
+3038,15,Wolfhalden
+3101,16,Appenzell
+3102,16,Gonten
+3104,16,Schlatt-Haslen
+3111,16,Oberegg
+3112,16,Schwende-Rüte
+3201,17,Häggenschwil
+3202,17,Muolen
+3203,17,St. Gallen
+3204,17,Wittenbach
+3211,17,Berg (SG)
+3212,17,Eggersriet
+3213,17,Goldach
+3214,17,Mörschwil
+3215,17,Rorschach
+3216,17,Rorschacherberg
+3217,17,Steinach
+3218,17,Tübach
+3219,17,Untereggen
+3231,17,Au (SG)
+3232,17,Balgach
+3233,17,Berneck
+3234,17,Diepoldsau
+3235,17,Rheineck
+3236,17,St. Margrethen
+3237,17,Thal
+3238,17,Widnau
+3251,17,Altstätten
+3252,17,Eichberg
+3253,17,Marbach (SG)
+3254,17,Oberriet (SG)
+3255,17,Rebstein
+3256,17,Rüthi (SG)
+3271,17,Buchs (SG)
+3272,17,Gams
+3273,17,Grabs
+3274,17,Sennwald
+3275,17,Sevelen
+3276,17,Wartau
+3291,17,Bad Ragaz
+3292,17,Flums
+3293,17,Mels
+3294,17,Pfäfers
+3295,17,Quarten
+3296,17,Sargans
+3297,17,Vilters-Wangs
+3298,17,Walenstadt
+3311,17,Amden
+3312,17,Benken (SG)
+3313,17,Kaltbrunn
+3315,17,Schänis
+3316,17,Weesen
+3338,17,Schmerikon
+3339,17,Uznach
+3340,17,Rapperswil-Jona
+3341,17,Gommiswald
+3342,17,Eschenbach (SG)
+3352,17,Ebnat-Kappel
+3359,17,Wildhaus-Alt St. Johann
+3360,17,Nesslau
+3374,17,Lichtensteig
+3379,17,Wattwil
+3392,17,Kirchberg (SG)
+3393,17,Lütisburg
+3394,17,Mosnang
+3395,17,Bütschwil-Ganterschwil
+3396,17,Neckertal
+3401,17,Degersheim
+3402,17,Flawil
+3405,17,Jonschwil
+3407,17,Oberuzwil
+3408,17,Uzwil
+3422,17,Niederbüren
+3423,17,Niederhelfenschwil
+3424,17,Oberbüren
+3426,17,Zuzwil (SG)
+3427,17,Wil (SG)
+3441,17,Andwil (SG)
+3442,17,Gaiserwald
+3443,17,Gossau (SG)
+3444,17,Waldkirch
+3506,18,Vaz/Obervaz
+3513,18,Lantsch/Lenz
+3514,18,Schmitten (GR)
+3542,18,Albula/Alvra
+3543,18,Surses
+3544,18,Bergün Filisur
+3551,18,Brusio
+3561,18,Poschiavo
+3572,18,Falera
+3575,18,Laax
+3581,18,Sagogn
+3582,18,Schluein
+3603,18,Vals
+3618,18,Lumnezia
+3619,18,Ilanz/Glion
+3633,18,Fürstenau
+3637,18,Rothenbrunnen
+3638,18,Scharans
+3640,18,Sils im Domleschg
+3661,18,Cazis
+3662,18,Flerden
+3663,18,Masein
+3668,18,Thusis
+3669,18,Tschappina
+3670,18,Urmein
+3672,18,Safiental
+3673,18,Domleschg
+3681,18,Avers
+3695,18,Sufers
+3701,18,Andeer
+3711,18,Rongellen
+3712,18,Zillis-Reischen
+3713,18,Ferrera
+3714,18,Rheinwald
+3715,18,Muntogna da Schons
+3721,18,Bonaduz
+3722,18,Domat/Ems
+3723,18,Rhäzüns
+3731,18,Felsberg
+3732,18,Flims
+3733,18,Tamins
+3734,18,Trin
+3746,18,Zernez
+3752,18,Samnaun
+3762,18,Scuol
+3764,18,Valsot
+3781,18,Bever
+3782,18,Celerina/Schlarigna
+3783,18,Madulain
+3784,18,Pontresina
+3785,18,La Punt Chamues-ch
+3786,18,Samedan
+3787,18,St. Moritz
+3788,18,S-chanf
+3789,18,Sils im Engadin/Segl
+3790,18,Silvaplana
+3791,18,Zuoz
+3792,18,Bregaglia
+3804,18,Buseno
+3805,18,Castaneda
+3808,18,Rossa
+3810,18,Santa Maria in Calanca
+3821,18,Lostallo
+3822,18,Mesocco
+3823,18,Soazza
+3831,18,Cama
+3832,18,Grono
+3834,18,Roveredo (GR)
+3835,18,San Vittore
+3837,18,Calanca
+3847,18,Val Müstair
+3851,18,Davos
+3861,18,Fideris
+3862,18,Furna
+3863,18,Jenaz
+3871,18,Klosters
+3881,18,Conters im Prättigau
+3882,18,Küblis
+3891,18,Luzein
+3901,18,Chur
+3911,18,Churwalden
+3921,18,Arosa
+3945,18,Trimmis
+3946,18,Untervaz
+3947,18,Zizers
+3951,18,Fläsch
+3952,18,Jenins
+3953,18,Maienfeld
+3954,18,Malans
+3955,18,Landquart
+3961,18,Grüsch
+3962,18,Schiers
+3972,18,Seewis im Prättigau
+3981,18,Breil/Brigels
+3982,18,Disentis/Mustér
+3983,18,Medel (Lucmagn)
+3985,18,Sumvitg
+3986,18,Tujetsch
+3987,18,Trun
+3988,18,Obersaxen Mundaun
+4001,19,Aarau
+4002,19,Biberstein
+4003,19,Buchs (AG)
+4004,19,Densbüren
+4005,19,Erlinsbach (AG)
+4006,19,Gränichen
+4007,19,Hirschthal
+4008,19,Küttigen
+4009,19,Muhen
+4010,19,Oberentfelden
+4012,19,Suhr
+4013,19,Unterentfelden
+4021,19,Baden
+4022,19,Bellikon
+4023,19,Bergdietikon
+4024,19,Birmenstorf (AG)
+4026,19,Ennetbaden
+4027,19,Fislisbach
+4028,19,Freienwil
+4029,19,Gebenstorf
+4030,19,Killwangen
+4031,19,Künten
+4032,19,Mägenwil
+4033,19,Mellingen
+4034,19,Neuenhof
+4035,19,Niederrohrdorf
+4037,19,Oberrohrdorf
+4038,19,Obersiggenthal
+4039,19,Remetschwil
+4040,19,Spreitenbach
+4041,19,Stetten (AG)
+4044,19,Untersiggenthal
+4045,19,Wettingen
+4046,19,Wohlenschwil
+4047,19,Würenlingen
+4048,19,Würenlos
+4049,19,Ehrendingen
+4061,19,Arni (AG)
+4062,19,Berikon
+4063,19,Bremgarten (AG)
+4064,19,Büttikon
+4065,19,Dottikon
+4066,19,Eggenwil
+4067,19,Fischbach-Göslikon
+4068,19,Hägglingen
+4071,19,Jonen
+4072,19,Niederwil (AG)
+4073,19,Oberlunkhofen
+4074,19,Oberwil-Lieli
+4075,19,Rudolfstetten-Friedlisberg
+4076,19,Sarmenstorf
+4077,19,Tägerig
+4078,19,Uezwil
+4079,19,Unterlunkhofen
+4080,19,Villmergen
+4081,19,Widen
+4082,19,Wohlen (AG)
+4083,19,Zufikon
+4084,19,Islisberg
+4091,19,Auenstein
+4092,19,Birr
+4093,19,Birrhard
+4095,19,Brugg
+4099,19,Habsburg
+4100,19,Hausen (AG)
+4104,19,Lupfig
+4105,19,Mandach
+4106,19,Mönthal
+4107,19,Mülligen
+4110,19,Remigen
+4111,19,Riniken
+4112,19,Rüfenach
+4117,19,Thalheim (AG)
+4120,19,Veltheim (AG)
+4121,19,Villigen
+4123,19,Windisch
+4124,19,Bözberg
+4125,19,Schinznach
+4131,19,Beinwil am See
+4132,19,Birrwil
+4134,19,Dürrenäsch
+4135,19,Gontenschwil
+4136,19,Holziken
+4137,19,Leimbach (AG)
+4138,19,Leutwil
+4139,19,Menziken
+4140,19,Oberkulm
+4141,19,Reinach (AG)
+4142,19,Schlossrued
+4143,19,Schmiedrued
+4144,19,Schöftland
+4145,19,Teufenthal (AG)
+4146,19,Unterkulm
+4147,19,Zetzwil
+4161,19,Eiken
+4163,19,Frick
+4164,19,Gansingen
+4165,19,Gipf-Oberfrick
+4169,19,Kaisten
+4170,19,Laufenburg
+4172,19,Münchwilen (AG)
+4173,19,Oberhof
+4175,19,Oeschgen
+4176,19,Schwaderloch
+4177,19,Sisseln
+4181,19,Wittnau
+4182,19,Wölflinswil
+4183,19,Zeihen
+4184,19,Mettauertal
+4185,19,Böztal
+4186,19,Herznach-Ueken
+4191,19,Ammerswil
+4192,19,Boniswil
+4193,19,Brunegg
+4194,19,Dintikon
+4195,19,Egliswil
+4196,19,Fahrwangen
+4197,19,Hallwil
+4198,19,Hendschiken
+4199,19,Holderbank (AG)
+4200,19,Hunzenschwil
+4201,19,Lenzburg
+4202,19,Meisterschwanden
+4203,19,Möriken-Wildegg
+4204,19,Niederlenz
+4205,19,Othmarsingen
+4206,19,Rupperswil
+4207,19,Schafisheim
+4208,19,Seengen
+4209,19,Seon
+4210,19,Staufen
+4221,19,Abtwil
+4222,19,Aristau
+4223,19,Auw
+4224,19,Beinwil (Freiamt)
+4226,19,Besenbüren
+4227,19,Bettwil
+4228,19,Boswil
+4229,19,Bünzen
+4230,19,Buttwil
+4231,19,Dietwil
+4232,19,Geltwil
+4233,19,Kallern
+4234,19,Merenschwand
+4235,19,Mühlau
+4236,19,Muri (AG)
+4237,19,Oberrüti
+4238,19,Rottenschwil
+4239,19,Sins
+4240,19,Waltenschwil
+4251,19,Hellikon
+4252,19,Kaiseraugst
+4253,19,Magden
+4254,19,Möhlin
+4255,19,Mumpf
+4256,19,Obermumpf
+4257,19,Olsberg
+4258,19,Rheinfelden
+4259,19,Schupfart
+4260,19,Stein (AG)
+4261,19,Wallbach
+4262,19,Wegenstetten
+4263,19,Zeiningen
+4264,19,Zuzgen
+4271,19,Aarburg
+4273,19,Bottenwil
+4274,19,Brittnau
+4275,19,Kirchleerau
+4276,19,Kölliken
+4277,19,Moosleerau
+4279,19,Murgenthal
+4280,19,Oftringen
+4281,19,Reitnau
+4282,19,Rothrist
+4283,19,Safenwil
+4284,19,Staffelbach
+4285,19,Strengelbach
+4286,19,Uerkheim
+4287,19,Vordemwald
+4288,19,Wiliberg
+4289,19,Zofingen
+4303,19,Böttstein
+4304,19,Döttingen
+4305,19,Endingen
+4306,19,Fisibach
+4307,19,Full-Reuenthal
+4309,19,Klingnau
+4310,19,Koblenz
+4311,19,Leibstadt
+4312,19,Lengnau (AG)
+4313,19,Leuggern
+4314,19,Mellikon
+4318,19,Schneisingen
+4319,19,Siglistorf
+4320,19,Tegerfelden
+4324,19,Zurzach
+4401,20,Arbon
+4406,20,Dozwil
+4411,20,Egnach
+4416,20,Hefenhofen
+4421,20,Horn
+4426,20,Kesswil
+4431,20,Roggwil (TG)
+4436,20,Romanshorn
+4441,20,Salmsach
+4446,20,Sommeri
+4451,20,Uttwil
+4461,20,Amriswil
+4471,20,Bischofszell
+4476,20,Erlen
+4486,20,Hauptwil-Gottshaus
+4495,20,Hohentannen
+4501,20,Kradolf-Schönenberg
+4506,20,Sulgen
+4511,20,Zihlschlacht-Sitterdorf
+4536,20,Basadingen-Schlattingen
+4545,20,Diessenhofen
+4546,20,Schlatt (TG)
+4551,20,Aadorf
+4561,20,Felben-Wellhausen
+4566,20,Frauenfeld
+4571,20,Gachnang
+4590,20,Hüttlingen
+4591,20,Matzingen
+4601,20,Neunforn
+4606,20,Stettfurt
+4611,20,Thundorf
+4616,20,Uesslingen-Buch
+4621,20,Warth-Weiningen
+4641,20,Altnau
+4643,20,Bottighofen
+4646,20,Ermatingen
+4651,20,Gottlieben
+4656,20,Güttingen
+4666,20,Kemmental
+4671,20,Kreuzlingen
+4681,20,Langrickenbach
+4683,20,Lengwil
+4691,20,Münsterlingen
+4696,20,Tägerwilen
+4701,20,Wäldi
+4711,20,Affeltrangen
+4716,20,Bettwiesen
+4721,20,Bichelsee-Balterswil
+4723,20,Braunau
+4724,20,Eschlikon
+4726,20,Fischingen
+4741,20,Lommis
+4746,20,Münchwilen (TG)
+4751,20,Rickenbach (TG)
+4756,20,Schönholzerswilen
+4761,20,Sirnach
+4776,20,Tobel-Tägerschen
+4781,20,Wängi
+4786,20,Wilen (TG)
+4791,20,Wuppenau
+4801,20,Berlingen
+4806,20,Eschenz
+4811,20,Herdern
+4816,20,Homburg
+4821,20,Hüttwilen
+4826,20,Mammern
+4831,20,Müllheim
+4841,20,Pfyn
+4846,20,Raperswilen
+4851,20,Salenstein
+4864,20,Steckborn
+4871,20,Wagenhausen
+4881,20,Amlikon-Bissegg
+4891,20,Berg (TG)
+4901,20,Birwinken
+4911,20,Bürglen (TG)
+4921,20,Bussnang
+4941,20,Märstetten
+4946,20,Weinfelden
+4951,20,Wigoltingen
+5001,21,Arbedo-Castione
+5002,21,Bellinzona
+5003,21,Cadenazzo
+5009,21,Isone
+5010,21,Lumino
+5017,21,Sant'Antonino
+5048,21,Acquarossa
+5049,21,Blenio
+5050,21,Serravalle
+5061,21,Airolo
+5063,21,Bedretto
+5071,21,Dalpe
+5072,21,Faido
+5073,21,Giornico
+5076,21,Personico
+5077,21,Pollegio
+5079,21,Quinto
+5091,21,Ascona
+5096,21,Brione sopra Minusio
+5097,21,Brissago
+5108,21,Gordola
+5112,21,Lavertezzo
+5113,21,Locarno
+5115,21,Losone
+5117,21,Mergoscia
+5118,21,Minusio
+5120,21,Muralto
+5121,21,Orselina
+5125,21,Ronco sopra Ascona
+5131,21,Tenero-Contra
+5136,21,Onsernone
+5138,21,Cugnasco-Gerra
+5141,21,Agno
+5143,21,Aranno
+5144,21,Arogno
+5148,21,Bedano
+5151,21,Bioggio
+5154,21,Bissone
+5160,21,Brusino Arsizio
+5161,21,Cademario
+5162,21,Cadempino
+5167,21,Canobbio
+5171,21,Caslano
+5176,21,Comano
+5180,21,Cureglia
+5186,21,Grancia
+5187,21,Gravesano
+5189,21,Lamone
+5192,21,Lugano
+5193,21,Magliaso
+5194,21,Manno
+5196,21,Massagno
+5198,21,Melide
+5199,21,Mezzovico-Vira
+5203,21,Morcote
+5205,21,Muzzano
+5206,21,Neggio
+5208,21,Origlio
+5210,21,Paradiso
+5212,21,Ponte Capriasca
+5214,21,Porza
+5216,21,Pura
+5221,21,Savosa
+5225,21,Sorengo
+5226,21,Capriasca
+5227,21,Torricella-Taverne
+5230,21,Vernate
+5231,21,Vezia
+5233,21,Vico Morcote
+5236,21,Collina d'Oro
+5237,21,Alto Malcantone
+5238,21,Monteceneri
+5239,21,Tresa
+5240,21,Val Mara
+5242,21,Balerna
+5249,21,Castel San Pietro
+5250,21,Chiasso
+5251,21,Coldrerio
+5254,21,Mendrisio
+5257,21,Morbio Inferiore
+5260,21,Novazzano
+5263,21,Riva San Vitale
+5266,21,Stabio
+5268,21,Vacallo
+5269,21,Breggia
+5281,21,Biasca
+5287,21,Riviera
+5304,21,Bosco/Gurin
+5307,21,Campo (Vallemaggia)
+5309,21,Cerentino
+5310,21,Cevio
+5315,21,Linescio
+5317,21,Maggia
+5323,21,Lavizzara
+5324,21,Avegno Gordevio
+5391,21,Comunanza Cadenazzo/Monteceneri
+5394,21,Comunanza Capriasca/Lugano
+5395,21,Lema
+5396,21,Terre di Pedemonte
+5397,21,Centovalli
+5398,21,Gambarogno
+5399,21,Verzasca
+5401,22,Aigle
+5402,22,Bex
+5403,22,Chessel
+5404,22,Corbeyrier
+5405,22,Gryon
+5406,22,Lavey-Morcles
+5407,22,Leysin
+5408,22,Noville
+5409,22,Ollon
+5410,22,Ormont-Dessous
+5411,22,Ormont-Dessus
+5412,22,Rennaz
+5413,22,Roche (VD)
+5414,22,Villeneuve (VD)
+5415,22,Yvorne
+5422,22,Aubonne
+5423,22,Ballens
+5424,22,Berolle
+5425,22,Bière
+5426,22,Bougy-Villars
+5427,22,Féchy
+5428,22,Gimel
+5429,22,Longirod
+5430,22,Marchissy
+5431,22,Mollens (VD)
+5434,22,Saint-George
+5435,22,Saint-Livres
+5436,22,Saint-Oyens
+5437,22,Saubraz
+5451,22,Avenches
+5456,22,Cudrefin
+5458,22,Faoug
+5464,22,Vully-les-Lacs
+5471,22,Bettens
+5472,22,Bournens
+5473,22,Boussens
+5474,22,La Chaux (Cossonay)
+5475,22,Chavannes-le-Veyron
+5476,22,Chevilly
+5477,22,Cossonay
+5479,22,Cuarnens
+5480,22,Daillens
+5481,22,Dizy
+5482,22,Eclépens
+5483,22,Ferreyres
+5484,22,Gollion
+5485,22,Grancy
+5486,22,L'Isle
+5487,22,Lussery-Villars
+5488,22,Mauraz
+5489,22,Mex (VD)
+5490,22,Moiry
+5491,22,Mont-la-Ville
+5492,22,Montricher
+5493,22,Orny
+5495,22,Penthalaz
+5496,22,Penthaz
+5497,22,Pompaples
+5498,22,La Sarraz
+5499,22,Senarclens
+5501,22,Sullens
+5503,22,Vufflens-la-Ville
+5511,22,Assens
+5512,22,Bercher
+5514,22,Bottens
+5515,22,Bretigny-sur-Morrens
+5516,22,Cugy (VD)
+5518,22,Echallens
+5520,22,Essertines-sur-Yverdon
+5521,22,Etagnières
+5522,22,Fey
+5523,22,Froideville
+5527,22,Morrens (VD)
+5529,22,Oulens-sous-Echallens
+5530,22,Pailly
+5531,22,Penthéréaz
+5533,22,Poliez-Pittet
+5534,22,Rueyres
+5535,22,Saint-Barthélemy (VD)
+5537,22,Villars-le-Terroir
+5539,22,Vuarrens
+5540,22,Montilliez
+5541,22,Goumoëns
+5551,22,Bonvillars
+5552,22,Bullet
+5553,22,Champagne
+5554,22,Concise
+5555,22,Corcelles-près-Concise
+5556,22,Fiez
+5557,22,Fontaines-sur-Grandson
+5559,22,Giez
+5560,22,Grandevent
+5561,22,Grandson
+5562,22,Mauborget
+5563,22,Mutrux
+5564,22,Novalles
+5565,22,Onnens (VD)
+5566,22,Provence
+5568,22,Sainte-Croix
+5571,22,Tévenon
+5581,22,Belmont-sur-Lausanne
+5582,22,Cheseaux-sur-Lausanne
+5583,22,Crissier
+5584,22,Epalinges
+5585,22,Jouxtens-Mézery
+5586,22,Lausanne
+5587,22,Le Mont-sur-Lausanne
+5588,22,Paudex
+5589,22,Prilly
+5590,22,Pully
+5591,22,Renens (VD)
+5592,22,Romanel-sur-Lausanne
+5601,22,Chexbres
+5604,22,Forel (Lavaux)
+5606,22,Lutry
+5607,22,Puidoux
+5609,22,Rivaz
+5610,22,Saint-Saphorin (Lavaux)
+5611,22,Savigny
+5613,22,Bourg-en-Lavaux
+5621,22,Aclens
+5622,22,Bremblens
+5623,22,Buchillon
+5624,22,Bussigny
+5627,22,Chavannes-près-Renens
+5628,22,Chigny
+5629,22,Clarmont
+5631,22,Denens
+5632,22,Denges
+5633,22,Echandens
+5634,22,Echichens
+5635,22,Ecublens (VD)
+5636,22,Etoy
+5637,22,Lavigny
+5638,22,Lonay
+5639,22,Lully (VD)
+5640,22,Lussy-sur-Morges
+5642,22,Morges
+5643,22,Préverenges
+5645,22,Romanel-sur-Morges
+5646,22,Saint-Prex
+5648,22,Saint-Sulpice (VD)
+5649,22,Tolochenaz
+5650,22,Vaux-sur-Morges
+5651,22,Villars-Sainte-Croix
+5652,22,Villars-sous-Yens
+5653,22,Vufflens-le-Château
+5654,22,Vullierens
+5655,22,Yens
+5656,22,Hautemorges
+5661,22,Boulens
+5663,22,Bussy-sur-Moudon
+5665,22,Chavannes-sur-Moudon
+5669,22,Curtilles
+5671,22,Dompierre (VD)
+5673,22,Hermenches
+5674,22,Lovatens
+5675,22,Lucens
+5678,22,Moudon
+5680,22,Ogens
+5683,22,Prévonloup
+5684,22,Rossenges
+5688,22,Syens
+5690,22,Villars-le-Comte
+5692,22,Vucherens
+5693,22,Montanaire
+5701,22,Arnex-sur-Nyon
+5702,22,Arzier-Le Muids
+5703,22,Bassins
+5704,22,Begnins
+5705,22,Bogis-Bossey
+5706,22,Borex
+5707,22,Chavannes-de-Bogis
+5708,22,Chavannes-des-Bois
+5709,22,Chéserex
+5710,22,Coinsins
+5711,22,Commugny
+5712,22,Coppet
+5713,22,Crans (VD)
+5714,22,Crassier
+5715,22,Duillier
+5716,22,Eysins
+5717,22,Founex
+5718,22,Genolier
+5719,22,Gingins
+5720,22,Givrins
+5721,22,Gland
+5722,22,Grens
+5723,22,Mies
+5724,22,Nyon
+5725,22,Prangins
+5726,22,La Rippe
+5727,22,Saint-Cergue
+5728,22,Signy-Avenex
+5729,22,Tannay
+5730,22,Trélex
+5731,22,Le Vaud
+5732,22,Vich
+5741,22,L'Abergement
+5742,22,Agiez
+5743,22,Arnex-sur-Orbe
+5744,22,Ballaigues
+5745,22,Baulmes
+5746,22,Bavois
+5747,22,Bofflens
+5748,22,Bretonnières
+5749,22,Chavornay
+5750,22,Les Clées
+5752,22,Croy
+5754,22,Juriens
+5755,22,Lignerolle
+5756,22,Montcherand
+5757,22,Orbe
+5758,22,La Praz
+5759,22,Premier
+5760,22,Rances
+5761,22,Romainmôtier-Envy
+5762,22,Sergey
+5763,22,Valeyres-sous-Rances
+5764,22,Vallorbe
+5765,22,Vaulion
+5766,22,Vuiteboeuf
+5785,22,Corcelles-le-Jorat
+5790,22,Maracon
+5792,22,Montpreveyres
+5798,22,Ropraz
+5799,22,Servion
+5803,22,Vulliens
+5804,22,Jorat-Menthue
+5805,22,Oron
+5806,22,Jorat-Mézières
+5812,22,Champtauroz
+5813,22,Chevroux
+5816,22,Corcelles-près-Payerne
+5817,22,Grandcour
+5819,22,Henniez
+5821,22,Missy
+5822,22,Payerne
+5827,22,Trey
+5828,22,Treytorrens (Payerne)
+5830,22,Villarzel
+5831,22,Valbroye
+5841,22,Château-d'Oex
+5842,22,Rossinière
+5843,22,Rougemont
+5851,22,Allaman
+5852,22,Bursinel
+5853,22,Bursins
+5854,22,Burtigny
+5855,22,Dully
+5856,22,Essertines-sur-Rolle
+5857,22,Gilly
+5858,22,Luins
+5859,22,Mont-sur-Rolle
+5860,22,Perroy
+5861,22,Rolle
+5862,22,Tartegnin
+5863,22,Vinzel
+5871,22,L'Abbaye
+5872,22,Le Chenit
+5873,22,Le Lieu
+5882,22,Chardonne
+5883,22,Corseaux
+5884,22,Corsier-sur-Vevey
+5885,22,Jongny
+5886,22,Montreux
+5889,22,La Tour-de-Peilz
+5890,22,Vevey
+5891,22,Veytaux
+5892,22,Blonay - Saint-Légier
+5902,22,Belmont-sur-Yverdon
+5903,22,Bioley-Magnoux
+5904,22,Chamblon
+5905,22,Champvent
+5907,22,Chavannes-le-Chêne
+5908,22,Chêne-Pâquier
+5909,22,Cheseaux-Noréaz
+5910,22,Cronay
+5911,22,Cuarny
+5912,22,Démoret
+5913,22,Donneloye
+5914,22,Ependes (VD)
+5919,22,Mathod
+5921,22,Molondin
+5922,22,Montagny-près-Yverdon
+5923,22,Oppens
+5924,22,Orges
+5925,22,Orzens
+5926,22,Pomy
+5928,22,Rovray
+5929,22,Suchy
+5930,22,Suscévaz
+5931,22,Treycovagnes
+5932,22,Ursins
+5933,22,Valeyres-sous-Montagny
+5934,22,Valeyres-sous-Ursins
+5935,22,Villars-Epeney
+5937,22,Vugelles-La Mothe
+5938,22,Yverdon-les-Bains
+5939,22,Yvonand
+6002,23,Brig-Glis
+6004,23,Eggerberg
+6007,23,Naters
+6008,23,Ried-Brig
+6009,23,Simplon
+6010,23,Termen
+6011,23,Zwischbergen
+6021,23,Ardon
+6022,23,Chamoson
+6023,23,Conthey
+6024,23,Nendaz
+6025,23,Vétroz
+6032,23,Bourg-Saint-Pierre
+6033,23,Liddes
+6034,23,Orsières
+6035,23,Sembrancher
+6037,23,Val de Bagnes
+6052,23,Bellwald
+6054,23,Binn
+6056,23,Ernen
+6057,23,Fiesch
+6058,23,Fieschertal
+6061,23,Lax
+6076,23,Obergoms
+6077,23,Goms
+6082,23,Ayent
+6083,23,Evolène
+6084,23,Hérémence
+6087,23,Saint-Martin (VS)
+6089,23,Vex
+6090,23,Mont-Noble
+6101,23,Agarn
+6102,23,Albinen
+6104,23,Ergisch
+6109,23,Inden
+6110,23,Leuk
+6111,23,Leukerbad
+6112,23,Oberems
+6113,23,Salgesch
+6116,23,Varen
+6117,23,Guttet-Feschel
+6118,23,Gampel-Bratsch
+6119,23,Turtmann-Unterems
+6131,23,Bovernier
+6133,23,Fully
+6134,23,Isérables
+6135,23,Leytron
+6136,23,Martigny
+6137,23,Martigny-Combe
+6139,23,Riddes
+6140,23,Saillon
+6141,23,Saxon
+6142,23,Trient
+6151,23,Champéry
+6152,23,Collombey-Muraz
+6153,23,Monthey
+6154,23,Port-Valais
+6155,23,Saint-Gingolph
+6156,23,Troistorrents
+6157,23,Val-d'Illiez
+6158,23,Vionnaz
+6159,23,Vouvry
+6172,23,Bister
+6173,23,Bitsch
+6177,23,Grengiols
+6181,23,Riederalp
+6191,23,Ausserberg
+6192,23,Blatten
+6193,23,Bürchen
+6194,23,Eischoll
+6195,23,Ferden
+6197,23,Kippel
+6198,23,Niedergesteln
+6199,23,Raron
+6201,23,Unterbäch
+6202,23,Wiler (Lötschen)
+6203,23,Mörel-Filet
+6204,23,Steg-Hohtenn
+6205,23,Bettmeralp
+6211,23,Collonges
+6212,23,Dorénaz
+6213,23,Evionnaz
+6214,23,Finhaut
+6215,23,Massongex
+6217,23,Saint-Maurice
+6218,23,Salvan
+6219,23,Vernayaz
+6220,23,Vérossaz
+6232,23,Chalais
+6235,23,Chippis
+6238,23,Grône
+6239,23,Icogne
+6240,23,Lens
+6246,23,Saint-Léonard
+6248,23,Sierre
+6252,23,Anniviers
+6253,23,Crans-Montana
+6254,23,Noble-Contrée
+6261,23,Arbaz
+6263,23,Grimisuat
+6265,23,Savièse
+6266,23,Sion
+6267,23,Veysonnaz
+6281,23,Baltschieder
+6282,23,Eisten
+6283,23,Embd
+6285,23,Grächen
+6286,23,Lalden
+6287,23,Randa
+6288,23,Saas-Almagell
+6289,23,Saas-Balen
+6290,23,Saas-Fee
+6291,23,Saas-Grund
+6292,23,St. Niklaus
+6293,23,Stalden (VS)
+6294,23,Staldenried
+6295,23,Täsch
+6296,23,Törbel
+6297,23,Visp
+6298,23,Visperterminen
+6299,23,Zeneggen
+6300,23,Zermatt
+6404,24,Boudry
+6408,24,Cortaillod
+6413,24,Rochefort
+6416,24,Milvignes
+6417,24,La Grande Béroche
+6421,24,La Chaux-de-Fonds
+6422,24,Les Planchettes
+6423,24,La Sagne
+6432,24,La Brévine
+6433,24,Brot-Plamboz
+6434,24,Le Cerneux-Péquignot
+6435,24,La Chaux-du-Milieu
+6436,24,Le Locle
+6437,24,Les Ponts-de-Martel
+6451,24,Cornaux
+6452,24,Cressier (NE)
+6455,24,Le Landeron
+6456,24,Lignières
+6458,24,Neuchâtel
+6487,24,Val-de-Ruz
+6504,24,La Côte-aux-Fées
+6511,24,Les Verrières
+6512,24,Val-de-Travers
+6513,24,Laténa
+6601,25,Aire-la-Ville
+6602,25,Anières
+6603,25,Avully
+6604,25,Avusy
+6605,25,Bardonnex
+6606,25,Bellevue
+6607,25,Bernex
+6608,25,Carouge (GE)
+6609,25,Cartigny
+6610,25,Céligny
+6611,25,Chancy
+6612,25,Chêne-Bougeries
+6613,25,Chêne-Bourg
+6614,25,Choulex
+6615,25,Collex-Bossy
+6616,25,Collonge-Bellerive
+6617,25,Cologny
+6618,25,Confignon
+6619,25,Corsier (GE)
+6620,25,Dardagny
+6621,25,Genève
+6622,25,Genthod
+6623,25,Le Grand-Saconnex
+6624,25,Gy
+6625,25,Hermance
+6626,25,Jussy
+6627,25,Laconnex
+6628,25,Lancy
+6629,25,Meinier
+6630,25,Meyrin
+6631,25,Onex
+6632,25,Perly-Certoux
+6633,25,Plan-les-Ouates
+6634,25,Pregny-Chambésy
+6635,25,Presinge
+6636,25,Puplinge
+6637,25,Russin
+6638,25,Satigny
+6639,25,Soral
+6640,25,Thônex
+6641,25,Troinex
+6642,25,Vandoeuvres
+6643,25,Vernier
+6644,25,Versoix
+6645,25,Veyrier
+6702,26,Boécourt
+6703,26,Bourrignon
+6704,26,Châtillon (JU)
+6706,26,Courchapoix
+6708,26,Courrendlin
+6709,26,Courroux
+6710,26,Courtételle
+6711,26,Delémont
+6712,26,Develier
+6713,26,Ederswiler
+6715,26,Mervelier
+6716,26,Mettembert
+6718,26,Movelier
+6719,26,Pleigne
+6721,26,Rossemaison
+6722,26,Saulcy
+6724,26,Soyhières
+6729,26,Haute-Sorne
+6730,26,Val Terbi
+6741,26,Le Bémont (JU)
+6742,26,Les Bois
+6743,26,Les Breuleux
+6745,26,Les Enfers
+6748,26,Les Genevez (JU)
+6750,26,Lajoux (JU)
+6751,26,Montfaucon
+6753,26,Muriaux
+6754,26,Le Noirmont
+6757,26,Saignelégier
+6758,26,Saint-Brais
+6759,26,Soubey
+6771,26,Alle
+6774,26,Boncourt
+6778,26,Bure
+6781,26,Coeuve
+6782,26,Cornol
+6783,26,Courchavon
+6784,26,Courgenay
+6785,26,Courtedoux
+6789,26,Fahy
+6790,26,Fontenais
+6792,26,Grandfontaine
+6800,26,Porrentruy
+6806,26,Vendlincourt
+6807,26,Basse-Allaine
+6808,26,Clos du Doubs
+6809,26,Haute-Ajoie
+6810,26,La Baroche
+6811,26,Damphreux-Lugnez
+6812,26,Basse-Vendline
+6831,26,Moutier
+9040,1,Greifensee
+9051,1,Zürichsee (ZH)
+9073,2,Thunersee
+9089,2,Brienzersee
+9149,2,Bielersee (BE)
+9150,24,Bielersee (NE)
+9152,2,Lac de Neuchâtel (BE)
+9155,24,Lac de Neuchâtel (NE)
+9328,17,Bodensee (SG)
+9329,20,Bodensee (TG)
